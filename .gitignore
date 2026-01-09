@@ -1,0 +1,15 @@
+# Java
+target/
+*.log
+.env
+
+# Node
+node_modules/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
